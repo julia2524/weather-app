@@ -11,7 +11,7 @@ import {
 } from "react-native";
 
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
-const API_KEY = "7f0fe16511829df85fabab69da72bd40";
+const API_KEY = "********";
 
 const icons: {
   [key: string]: keyof typeof Fontisto.glyphMap;
